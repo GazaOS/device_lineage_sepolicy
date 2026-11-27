@@ -19,6 +19,20 @@ ro.vendor.audio.dolby.surround.enable  u:object_r:exported_system_prop:s0
 # Custom legal URL
 ro.lineagelegal.url                    u:object_r:legal_url_prop:s0
 
+# Custom version (gazaos)
+ro.gazaos.device                       u:object_r:custom_version_prop:s0
+ro.gazaos.build.version                u:object_r:custom_version_prop:s0
+ro.gazaos.display.version              u:object_r:custom_version_prop:s0
+ro.gazaos.version                      u:object_r:custom_version_prop:s0
+ro.gazaos.build.type                   u:object_r:custom_version_prop:s0
+ro.gazaos.package.type                 u:object_r:custom_version_prop:s0
+ro.gazaos.edition                      u:object_r:custom_version_prop:s0
+ro.gazaos.maintainer                   u:object_r:custom_version_prop:s0
+ro.gazaos.logo                         u:object_r:custom_version_prop:s0
+ro.gazaos.motto                        u:object_r:custom_version_prop:s0
+ro.gazaos.hybrid                       u:object_r:custom_version_prop:s0
+ro.gazaos.ui                           u:object_r:custom_version_prop:s0
+
 # Custom version (lunaris)
 ro.lunaris.device                      u:object_r:custom_version_prop:s0
 ro.lunaris.build.version               u:object_r:custom_version_prop:s0
